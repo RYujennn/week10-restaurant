@@ -5,57 +5,47 @@
     <title>Marsa | Tunisian Kitchen in Brooklyn</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&amp;family=Fraunces:ital,wght@0,700;1,700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;1,700">
     <link rel="stylesheet" href="css/style.css">
   </head>
 
   <body>
     <!-- COMD 2451 practice project. Code and text created with ChatGPT. -->
-    <!--
-      Photographs from Unsplash, cropped and resized for this page.
-      Hari Nandakumar    https://unsplash.com/photos/assorted-foods-on-table-fi9kJ8-8BEk
-      Philip Veater      https://unsplash.com/photos/red-bell-pepper-Q6S1e72aoKs
-      Husien Bisky       https://unsplash.com/photos/whole-grilled-fish-topped-with-fresh-salsa-on-a-plate-CxPvry_ZDLg
-      Mae Mu             https://unsplash.com/photos/sliced-orange-fruit-in-bowl-9z-veIxii6k
-      Ayoub Chebbi       https://unsplash.com/photos/a-view-of-the-ocean-from-a-rooftop-of-a-building-sOYnDSB7clQ
-    -->
-    <div id="home">
-      <header class="w3-content w3-row">
-        <div class="w3-col s12 m4 l4">
-          <a class="logo" href="#home">Marsa</a>
-        </div>
-        <nav class="w3-col s12 m8 l8">
+    <div class="w3-content">
+      <header id="home" class="w3-row">
+        <a class="w3-third logo" href="#home">Marsa</a>
+        <nav class="w3-twothird">
           <a href="#home">Home</a>
           <a href="#menu">Menu</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
         </nav>
       </header>
+      <hr>
 
-      <!-- Welcome -->
-      <section class="w3-content w3-row welcome">
-        <div class="w3-col s12 m6 l5 intro">
+      <section class="w3-row">
+        <div class="w3-half intro">
           <p class="label">Welcome to Marsa</p>
           <h1>A taste of<br><i>Tunisia</i></h1>
-          <p class="intro-text">Pull up a chair at our Brooklyn table for crisp brik, shakshuka and fresh mint tea.</p>
-          <a class="button" href="#menu">View our menu &nbsp; &#8595;</a>
+          <p>Pull up a chair at our Brooklyn table for crisp brik, shakshuka and fresh mint tea.</p>
+          <a class="button" href="#menu">View our menu</a>
         </div>
-        <div class="w3-col s12 m6 l7">
-          <img class="table-photo" src="assets/shared-table.jpg" alt="A table set for sharing with warm bread, eggs in tomato sauce, chickpeas and chopped salad.">
+        <div class="w3-half">
+          <img src="assets/shared-table.jpg" alt="A shared table with bread, eggs in tomato sauce, chickpeas and salad.">
         </div>
       </section>
-    </div>
+      <hr>
 
-    <!-- Menu -->
-    <section id="menu" class="w3-content">
-      <h2 class="w3-center">Our menu</h2>
-      <div class="w3-row">
-        <article class="w3-col s12 m4 l4 course">
+      <section id="menu" class="w3-row">
+        <h2 class="w3-center">Our menu</h2>
+
+        <article class="w3-third">
           <div class="w3-center">
             <img src="assets/red-pepper.jpg" alt="A red pepper cut open to show the seeds.">
             <h3>Starters</h3>
           </div>
-
+          <hr>
           <h4>Brik à l’œuf <b>$9</b></h4>
           <p>Thin pastry fried until crisp, with tuna, parsley, capers and a soft egg inside.</p>
 
@@ -66,12 +56,12 @@
           <p>Warm chickpea soup poured over torn bread with cumin, lemon and harissa.</p>
         </article>
 
-        <article class="w3-col s12 m4 l4 course">
+        <article class="w3-third">
           <div class="w3-center">
             <img src="assets/grilled-fish.jpg" alt="Whole grilled fish topped with chopped tomatoes and herbs.">
             <h3>Mains</h3>
           </div>
-
+          <hr>
           <h4>Grilled Dorade <b>$28</b></h4>
           <p>Whole grilled sea bream with chopped tomatoes, fresh mint and lemon.</p>
 
@@ -82,12 +72,12 @@
           <p>Two eggs poached in a tomato and pepper sauce with harissa and warm bread.</p>
         </article>
 
-        <article class="w3-col s12 m4 l4 course">
+        <article class="w3-third">
           <div class="w3-center">
             <img src="assets/orange.jpg" alt="A slice of orange in a blue-rimmed bowl.">
             <h3>Desserts</h3>
           </div>
-
+          <hr>
           <h4>Makroudh <b>$7</b></h4>
           <p>Date-filled semolina pastries in orange blossom syrup, served with mint tea.</p>
 
@@ -97,42 +87,55 @@
           <h4>Orange Salad <b>$6</b></h4>
           <p>Fresh orange slices with a dusting of cinnamon, mint leaves and a little honey.</p>
         </article>
-      </div>
-    </section>
+      </section>
+      <hr>
 
-    <!-- About -->
-    <section id="about" class="w3-content w3-row">
-      <div class="w3-col s12 m6 l6">
-        <img class="sea-photo" src="assets/sidi-bou-said.jpg" alt="A palm tree and white rooftops overlooking the Mediterranean in Sidi Bou Said, Tunisia.">
-      </div>
-      <div class="w3-col s12 m6 l6 story">
-        <p class="label">About Marsa</p>
-        <h2>From La Marsa<br>to <i>Brooklyn</i></h2>
-        <p>We named our kitchen after La Marsa, a seaside town just outside Tunis. At home, Sunday lunch meant a whole fish in the middle of the table and everyone reaching for the last piece of bread.</p>
-        <p>Here in Brooklyn, we grill the peppers for our mechouia over an open flame. We wait until you order to fry the brik so the pastry stays crisp and the yolk stays soft.</p>
-      </div>
-    </section>
+      <section id="about" class="w3-row">
+        <div class="w3-half">
+          <img src="assets/sidi-bou-said.jpg" alt="A palm tree and white rooftops overlooking the Mediterranean in Sidi Bou Said, Tunisia.">
+        </div>
+        <div class="w3-half story">
+          <p class="label">About Marsa</p>
+          <h2>From La Marsa<br>to <i>Brooklyn</i></h2>
+          <p>We named our kitchen after La Marsa, a seaside town just outside Tunis. At home, Sunday lunch meant a whole fish in the middle of the table and everyone reaching for the last piece of bread.</p>
+          <p>Here in Brooklyn, we grill the peppers for our mechouia over an open flame. We wait until you order to fry the brik so the pastry stays crisp and the yolk stays soft.</p>
+        </div>
+      </section>
+    </div>
 
-    <!-- Contact -->
     <section id="contact">
       <div class="w3-content w3-row">
-        <div class="w3-col s12 m4 l4">
+        <div class="w3-third">
           <h2>Contact</h2>
           <p>(718) 555-0147</p>
         </div>
-        <div class="w3-col s12 m4 l4">
+        <div class="w3-third">
           <h3>Address</h3>
           <p>18 Saffron Lane<br>Brooklyn, NY 11201</p>
         </div>
-        <div class="w3-col s12 m4 l4">
+        <div class="w3-third">
           <h3>Hours</h3>
-          <p>Tuesday to Sunday, noon to 10 pm<br>Closed Mondays</p>
+          <p>Tue–Sun, noon to 10 pm<br>Closed Mondays</p>
         </div>
       </div>
-      <footer class="w3-content w3-row">
-        <p class="w3-col s8 m9 l9">Marsa is a fictional restaurant for a class project.</p>
-        <p class="w3-col s4 m3 l3 top-link"><a href="#home">Back to top &#8593;</a></p>
-      </footer>
     </section>
+
+    <footer class="w3-content">
+      <a href="#home">Back to top</a>
+      <h2>Photo credits</h2>
+      <ul>
+        <li>Hari Nandakumar. (21 August 2018). Assorted foods on table. Unsplash.
+          <a href="https://unsplash.com/photos/assorted-foods-on-table-fi9kJ8-8BEk">Table photo</a></li>
+        <li>Philip Veater. (3 December 2018). Red bell pepper. Unsplash.
+          <a href="https://unsplash.com/photos/red-bell-pepper-Q6S1e72aoKs">Pepper photo</a></li>
+        <li>Husien Bisky. (4 May 2026). Whole grilled fish topped with fresh salsa on a plate. Unsplash.
+          <a href="https://unsplash.com/photos/whole-grilled-fish-topped-with-fresh-salsa-on-a-plate-CxPvry_ZDLg">Fish photo</a></li>
+        <li>Mae Mu. (1 March 2019). Sliced orange fruit in bowl. Unsplash.
+          <a href="https://unsplash.com/photos/sliced-orange-fruit-in-bowl-9z-veIxii6k">Orange photo</a></li>
+        <li>Ayoub Chebbi. (19 January 2025). A view of the ocean from a rooftop of a building. Unsplash.
+          <a href="https://unsplash.com/photos/a-view-of-the-ocean-from-a-rooftop-of-a-building-sOYnDSB7clQ">Coast photo</a></li>
+      </ul>
+      <p>Marsa is a fictional restaurant for a class project.</p>
+    </footer>
   </body>
 </html>

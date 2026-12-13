@@ -1,364 +1,191 @@
-/* Page colors and type */
+/* Page */
 body {
-  margin: 0;
   background-color: #fff9eb;
   color: #1b2c45;
   font-family: "DM Sans", Arial, sans-serif;
-  font-size: 17px;
-  line-height: 1.55;
+  font-size: 16px;
 }
 
 .w3-content {
-  width: 88%;
-  max-width: 1180px;
+  width: 90%;
 }
 
-h1, h2, h3, h4, .logo {
-  font-family: "Fraunces", Georgia, serif;
-  color: #113aa1;
-  font-weight: 700;
-  line-height: 1.05;
+section {
+  padding: 48px 0;
+}
+
+hr {
+  border: 1px solid #113aa1;
   margin: 0;
 }
 
+h1, h2, h3, h4, .logo {
+  color: #113aa1;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: bold;
+  line-height: 1.1;
+  margin: 0;
+}
+
+h1 {
+  font-size: 86px;
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
 h2 {
-  font-size: 58px;
-  letter-spacing: -2px;
+  font-size: 50px;
 }
 
-a {
-  text-decoration: none;
+h3, #contact h2 {
+  font-size: 30px;
 }
 
-a:hover {
-  text-decoration: underline;
-}
-
-/* Navigation */
+/* Header */
 header {
-  padding: 15px 0;
-  border-bottom: 1px solid #113aa1;
+  padding: 16px 0;
+}
+
+header a, .button {
+  text-decoration: none;
+  font-weight: bold;
 }
 
 .logo {
   font-size: 42px;
   font-style: italic;
-  letter-spacing: -2px;
 }
 
 nav {
+  color: #113aa1;
   text-align: right;
-  padding: 5px 0;
 }
 
 nav a {
-  color: #113aa1;
   display: inline-block;
-  margin-left: 36px;
-  padding: 7px 0;
-  font-weight: 700;
+  padding: 12px 2%;
 }
 
-/* Welcome */
-.welcome {
-  padding: 58px 0 64px;
+nav a:hover {
+  text-decoration: underline;
 }
 
+/* Welcome and about */
 .intro {
-  padding: 32px 0 0;
+  font-size: 18px;
+  padding: 0 5% 0 0;
+}
+
+.story {
+  padding: 1% 0 0 5%;
 }
 
 .label {
-  margin: 0 0 18px;
   color: #b7351e;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 2px;
   text-transform: uppercase;
-}
-
-h1 {
-  font-size: 104px;
-  line-height: 0.96;
-  letter-spacing: -5px;
-}
-
-.intro-text {
-  max-width: 405px;
-  margin: 24px 26px 26px 0;
-  font-size: 19px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
 }
 
 .button {
-  background-color: #c73821;
-  color: #ffffff;
-  padding: 13px 27px;
-  text-align: center;
   display: inline-block;
-  font-weight: 700;
-  border-radius: 32px;
+  background-color: #c73821;
+  color: white;
+  padding: 12px 26px;
+  border-radius: 30px;
 }
 
 .button:hover {
   background-color: #113aa1;
-  text-decoration: none;
 }
 
-.table-photo, .sea-photo {
+img {
   width: 100%;
   border-radius: 50%;
   border: 2px solid #113aa1;
-  padding: 6px;
+  padding: 5px;
 }
 
 /* Menu */
-#menu {
-  border-top: 2px solid #113aa1;
-  border-bottom: 2px solid #113aa1;
-  padding: 50px 0 60px;
+article {
+  padding: 30px 1.5% 0 1.5%;
 }
 
-.course {
-  padding: 28px 2% 0;
+article img {
+  width: 128px;
 }
 
-.course img {
-  width: 124px;
-  border-radius: 50%;
-  border: 1px solid #113aa1;
+article h3 {
+  margin: 16px 0;
 }
 
-.course h3 {
-  margin: 16px 0 26px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid #113aa1;
-  font-size: 32px;
-  letter-spacing: -1px;
-}
-
-.course h4 {
+h4 {
+  font-size: 20px;
   margin-top: 24px;
-  font-size: 21px;
-  line-height: 1.25;
 }
 
-.course b {
-  float: right;
+h4 b {
   color: #b7351e;
-  font-family: "DM Sans", Arial, sans-serif;
-  font-size: 18px;
+  float: right;
 }
 
-.course p {
-  font-size: 16px;
-  margin: 7px 0 0;
+article p {
+  font-size: 15px;
+  margin: 8px 0;
 }
 
-/* About */
-#about {
-  padding: 72px 0;
-}
-
-.story {
-  padding: 32px 0 0 7%;
-}
-
-.story h2 {
-  margin-bottom: 22px;
-}
-
-/* Contact */
+/* Contact and photo credits */
 #contact {
   background-color: #113aa1;
   color: #fff9eb;
-  padding: 56px 0 18px;
 }
 
 #contact h2, #contact h3 {
   color: #fff9eb;
-  font-size: 32px;
-  letter-spacing: -1px;
 }
 
 footer {
-  margin-top: 34px;
-  padding-top: 10px;
+  padding: 32px 0;
   font-size: 14px;
-  border-top: 1px solid #fff9eb;
 }
 
-.top-link {
-  text-align: right;
-  font-weight: 700;
+footer h2 {
+  font-size: 24px;
+}
+
+footer a {
+  color: #113aa1;
+}
+
+footer > a {
+  float: right;
+}
+
+ul {
+  padding: 0 18px;
+}
+
+li {
+  margin: 7px 0;
 }
 
 /* Smaller screens */
-@media only screen and (max-width: 1250px) {
-  h1 {
-    font-size: 8vw;
-  }
-
-  h2 {
-    font-size: 4.6vw;
-  }
-
-  .intro, .story {
-    padding-top: 0;
-  }
+@media only screen and (max-width: 1100px) {
+  h1 { font-size: 7.5vw; }
+  h2 { font-size: 4.5vw; }
+  h4 { font-size: 18px; }
+  .intro, .story { padding: 0 3%; }
+  .w3-half img { margin-top: 6%; }
 }
 
-@media only screen and (max-width: 992px) {
-  .w3-content {
-    width: 92%;
-  }
-
-  .sea-photo {
-    margin-top: 40px;
-  }
-
-  .table-photo {
-    margin-top: 28px;
-  }
-
-  .intro-text, .story p {
-    font-size: 16px;
-  }
-
-  .course {
-    padding: 24px 1.5% 0;
-  }
-
-  .course h4 {
-    font-size: 18px;
-  }
-
-  .course p, .course b, #contact p {
-    font-size: 15px;
-  }
-
-  .story {
-    padding-left: 5%;
-  }
-}
-
-@media only screen and (max-width: 800px) {
-  .w3-content {
-    width: 88%;
-  }
-
-  .logo {
-    font-size: 34px;
-  }
-
-  .welcome .w3-col, #about .w3-col, #menu .w3-col {
-    width: 100%;
-  }
-
-  nav a {
-    margin-left: 20px;
-  }
-
-  .welcome {
-    text-align: center;
-    padding: 40px 0;
-  }
-
-  h1 {
-    font-size: 76px;
-    letter-spacing: -3px;
-  }
-
-  h2 {
-    font-size: 46px;
-  }
-
-  .intro-text {
-    margin: 20px auto 22px;
-  }
-
-  .sea-photo {
-    margin-top: 0;
-  }
-
-  .table-photo, .sea-photo {
-    max-width: 500px;
-    padding: 4px;
-  }
-
-  #menu {
-    padding: 38px 0 50px;
-  }
-
-  .course {
-    padding: 36px 5% 0;
-  }
-
-  .course h4 {
-    font-size: 21px;
-  }
-
-  .course p, .course b {
-    font-size: 16px;
-  }
-
-  #about {
-    text-align: center;
-    padding: 50px 0 36px;
-  }
-
-  .story {
-    padding: 32px 0 0;
-  }
-
-  #contact h2, #contact h3 {
-    font-size: 26px;
-  }
-}
-
-@media only screen and (max-width: 600px) {
-  header, nav {
-    text-align: center;
-  }
-
-  header {
-    padding: 12px 0 0;
-  }
-
-  nav a {
-    margin: 0 2%;
-    font-size: 15px;
-  }
-
-  h1 {
-    font-size: 16vw;
-  }
-
-  h2 {
-    font-size: 11vw;
-  }
-
-  .course {
-    padding: 32px 0 0;
-  }
-
-  #contact {
-    text-align: center;
-    padding: 18px 0;
-  }
-
-  #contact h2, #contact h3 {
-    margin-top: 26px;
-  }
-
-  #contact p {
-    margin: 10px 0;
-  }
-
-  footer {
-    text-align: left;
-  }
-
-  #contact footer p {
-    font-size: 13px;
-  }
+@media only screen and (max-width: 768px) {
+  .w3-half, .w3-third, .w3-twothird { width: 100%; }
+  header, nav, section { text-align: center; }
+  article { text-align: left; }
+  section { padding: 30px 0; }
+  h1 { font-size: 58px; }
+  h2 { font-size: 36px; }
+  .intro { padding: 0; }
+  .story { padding: 12px 0; }
 }
